@@ -110,12 +110,9 @@ button:disabled{cursor:not-allowed}
 .top-actions{display:flex;align-items:center;gap:14px;flex:none}
 .nav__studio{display:inline-flex;align-items:center;font-weight:800;font-size:14.5px;letter-spacing:.05em;color:var(--acc);text-decoration:none;padding:10px 6px}
 .nav__studio:hover{text-decoration:underline;text-underline-offset:4px}
-.motion-btn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:12px;border:2px solid var(--ink);background:var(--leaf);color:var(--ink);font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;box-shadow:3px 3px 0 color-mix(in srgb,var(--ink) 80%,transparent);transition:transform .16s var(--ease),box-shadow .16s var(--ease),border-color .2s,background .2s,color .2s}
-.motion-btn::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 8px var(--acc);transition:background .2s,box-shadow .2s}
-.motion-btn:hover{border-color:var(--acc);transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--acc)}
-.motion-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 color-mix(in srgb,var(--ink) 80%,transparent)}
-.motion-btn[aria-pressed="true"]{background:var(--acc);border-color:var(--ink);color:var(--acc-ink);box-shadow:3px 3px 0 color-mix(in srgb,var(--ink) 80%,transparent)}
-.motion-btn[aria-pressed="true"]::before{background:var(--acc-ink);box-shadow:none}
+.motion-btn{display:inline-flex;align-items:center;height:34px;padding:0 12px;border-radius:9px;border:1px solid var(--line);background:var(--panel-2);color:var(--muted);font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.04em;transition:border-color .15s,background .15s,color .15s}
+.motion-btn:hover{border-color:var(--acc);color:var(--ink)}
+.motion-btn[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
 html[data-motion="reduced"] *,html[data-motion="reduced"] *::before,html[data-motion="reduced"] *::after{animation:none!important;transition:none!important}
 html[data-motion="reduced"] .reveal{opacity:1;transform:none}
 .icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);display:inline-grid;place-items:center;transition:transform .2s var(--ease),border-color .2s,background .2s}
