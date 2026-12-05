@@ -110,9 +110,9 @@ button:disabled{cursor:not-allowed}
 .top-actions{display:flex;align-items:center;gap:14px;flex:none}
 .nav__studio{display:inline-flex;align-items:center;font-weight:800;font-size:14.5px;letter-spacing:.05em;color:var(--acc);text-decoration:none;padding:10px 6px}
 .nav__studio:hover{text-decoration:underline;text-underline-offset:4px}
-.motion-btn{display:inline-flex;align-items:center;border:none;background:none;font-family:inherit;font-weight:800;font-size:14.5px;letter-spacing:.05em;color:var(--muted);padding:10px 6px;transition:color .15s}
-.motion-btn:hover{color:var(--acc);text-decoration:underline;text-underline-offset:4px}
-.motion-btn[aria-pressed="true"]{color:var(--acc)}
+.motion-btn{display:inline-flex;align-items:center;border:none;background:none;font-family:inherit;font-weight:800;font-size:14.5px;letter-spacing:.05em;color:var(--acc);padding:10px 6px;transition:color .15s}
+.motion-btn:hover{text-decoration:underline;text-underline-offset:4px}
+.motion-btn[aria-pressed="true"]{color:var(--muted)}
 html[data-motion="reduced"] *,html[data-motion="reduced"] *::before,html[data-motion="reduced"] *::after{animation:none!important;transition:none!important}
 html[data-motion="reduced"] .reveal{opacity:1;transform:none}
 .icon-btn{width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);display:inline-grid;place-items:center;transition:transform .2s var(--ease),border-color .2s,background .2s}
@@ -381,7 +381,7 @@ html[data-motion="reduced"] .reveal{opacity:1;transform:none}
   </div>
   <div class="top-actions">
     <a class="nav__studio" href="#work" data-hover="STUDIO">Studio</a>
-    <button id="motionBtn" class="motion-btn" type="button" aria-pressed="false" title="Toggle reduced animations">Reduce Motion</button>
+    <button id="motionBtn" class="motion-btn" type="button" aria-pressed="false" title="Reduce animations">Motion</button>
   </div>
 </header>
 
@@ -1002,7 +1002,7 @@ function applyMotion(reduced){
   document.documentElement.dataset.motion = reduced ? 'reduced' : 'full';
   if(motionBtn){
     motionBtn.setAttribute('aria-pressed', String(reduced));
-    motionBtn.textContent = reduced ? 'Motion: Reduced' : 'Reduce Motion';
+    motionBtn.title = reduced ? 'Enable animations' : 'Reduce animations';
   }
   if(reduced && $('orbStage')) $('orbStage').style.transform = '';
   try{ localStorage.setItem('convertlab.motion', reduced ? 'reduced' : 'full'); }catch(_){}
