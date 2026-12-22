@@ -56,4 +56,3 @@ Licensed under the [MIT License](LICENSE).
 
 **Aizayano**  
 - GitHub: [@aizayano](https://github.com/aizayano)
-- X: [aizayano](https://github.com/aizayano)
